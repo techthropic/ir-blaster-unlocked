@@ -2,10 +2,12 @@
 
 **[Español](README.es.md)** · English
 
+**Orphaned infrared hardware, working again: the Gear4 UnityRemote without its app.** No cloud, no iPhone: an ESP32 puts it on MQTT and Home Assistant, or you drive it straight from Linux.
+
 ![Home Assistant talks MQTT to an ESP32, which talks Bluetooth to the old device, which sends infrared to the TV. It can also be driven straight from a Linux PC](docs/how-it-works-en.png)
 
-**Orphaned infrared hardware, working again.** Many universal remotes and phone accessories carry an infrared chip made by Universal Electronics (UEI). When the vendor's app disappears, the hardware
-becomes a paperweight, even though the chip is fine. This project documents how to talk to that chip and gives you a bridge that puts it on MQTT and Home Assistant: no cloud, no original app.
+Many universal remotes and phone accessories carry an infrared chip made by Universal Electronics (UEI). When the vendor's app disappears, the hardware becomes a paperweight, even though the chip is fine.
+This project also documents how to talk to that chip, for whoever wants to bring back another device.
 
 > **This project has two halves. You probably want both.**
 > 1. **This repo**: the bridge (ESP32 firmware), the chip's language and the device list.
@@ -114,19 +116,9 @@ To pair, hold the button 5 seconds, until the slow blink, and let go. Never comm
 - Infrared gives no feedback: "accepted" means the bridge sent it, not that the television obeyed.
 - Keep your broker private: whoever can publish to it can press your buttons.
 
-## Brands: why the list is missing, and how to build yours
+## Brands are not included
 
-The chip knows **660 device codes** ([equipos-de-fabrica.tsv](equipos-de-fabrica.tsv)) but not their brand names. The brand-to-code list comes from crossing 29 public lists and manuals.
-**It is not included**: several of those documents expressly forbid reproduction, and we found no equivalent list under a license compatible with this one. What we publish is our own program, which downloads the
-public lists to your computer and builds the table for you. Check that your use of those documents is allowed where you live.
-
-```bash
-sudo apt install poppler-utils                   # pdftotext
-python3 -I exploracion/armar_marcas.py --bajar   # downloads the lists and writes marcas.tsv
-```
-
-Some of those links may die with time: the program warns and goes on with the rest. Then, from the Home Assistant repo cloned next to this one, run `python3 actualizar_datos.py` to add the brands to the integration.
-Without them everything still works: the wizard tries codes by device type. Sources and method: [marcas.md](marcas.md).
+The chip knows 660 device codes but not their brand names, and the public lists that match them forbid copying. Everything works without them: you try codes by device type. [Why, and how to build your own list](docs/brands.md).
 
 ## Documents
 
@@ -143,10 +135,12 @@ The first three are in English and Spanish. The rest are in Spanish; the byte ta
 
 ## Who makes this
 
-**Techthropic** is a documentary channel **in Spanish** about how technology shapes culture, power and daily life, and about what happens when the machines we bought stop obeying us. Bringing
-back a device its maker abandoned is that story in small. If it helped you, come by:
+The remote still worked. What disappeared was the app.
 
-**[YouTube](https://www.youtube.com/@Techthropic)** · [Instagram](https://www.instagram.com/techthropic) · [TikTok](https://www.tiktok.com/@techthropic) · [X](https://x.com/techthropic)
+Who gets to decide when something you paid for stops working? That's the question behind **Techthropic**, a documentary channel, in Spanish, about technology and the power behind it. The first films are on the way:
+**[subscribe on YouTube to catch the first one](https://www.youtube.com/@Techthropic)**.
+
+Also on [Instagram](https://www.instagram.com/techthropic) · [TikTok](https://www.tiktok.com/@techthropic) · [X](https://x.com/techthropic)
 
 ## License and credits
 

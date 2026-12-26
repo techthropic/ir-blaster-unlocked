@@ -2,10 +2,12 @@
 
 Español · **[English](README.md)**
 
+**Aparatos infrarrojos huérfanos, otra vez en uso: el Gear4 UnityRemote sin su app.** Sin nube y sin iPhone: un ESP32 lo lleva a MQTT y a Home Assistant, o lo manejas directo desde Linux.
+
 ![Home Assistant le habla por MQTT a un ESP32, que le habla por Bluetooth al aparato viejo, que emite infrarrojo hacia el televisor. También se maneja directo desde un PC con Linux](docs/how-it-works-es.png)
 
-**Aparatos infrarrojos huérfanos, otra vez en uso.** Muchos controles universales y accesorios de celular llevan un chip infrarrojo de Universal Electronics (UEI). Cuando la app del fabricante desaparece, el
-aparato queda de adorno aunque el chip esté perfecto. Este proyecto documenta cómo hablarle a ese chip y trae un puente que lo lleva a MQTT y a Home Assistant: sin nube y sin la app original.
+Muchos controles universales y accesorios de celular llevan un chip infrarrojo de Universal Electronics (UEI). Cuando la app del fabricante desaparece, el aparato queda de adorno aunque el chip esté perfecto.
+Este proyecto documenta también cómo hablarle a ese chip, para quien quiera revivir otro aparato.
 
 > **Este proyecto tiene dos partes. Lo más probable es que quieras las dos.**
 > 1. **Este repo**: el puente (programa para ESP32), el idioma del chip y la lista de aparatos.
@@ -114,19 +116,9 @@ Para emparejar, mantén el botón 5 segundos, hasta el parpadeo lento, y suelta.
 - El infrarrojo no confirma nada: «aceptada» quiere decir que el puente la emitió, no que el televisor obedeció.
 - Mantén privado tu broker: quien pueda publicar en él puede oprimir tus botones.
 
-## Marcas: por qué no está la lista y cómo hacer la tuya
+## Las marcas no van incluidas
 
-El chip conoce **660 códigos de equipos** ([equipos-de-fabrica.tsv](equipos-de-fabrica.tsv)), pero no de qué marca son. Esa lista sale de cruzar 29 listas y manuales públicos.
-**No va incluida**: varios de esos documentos prohíben expresamente su reproducción, y no encontramos una lista equivalente con una licencia compatible con la de aquí. Publicamos nuestro programa, que baja
-las listas públicas a tu computador y arma la tabla. Revisa que el uso de esos documentos esté permitido donde vives.
-
-```bash
-sudo apt install poppler-utils                   # pdftotext
-python3 -I exploracion/armar_marcas.py --bajar   # baja las listas y escribe marcas.tsv
-```
-
-Con el tiempo, algunos enlaces pueden dejar de servir: el programa avisa y sigue con los demás. Después, desde el repo de Home Assistant clonado al lado de este, corre `python3 actualizar_datos.py` para sumar las marcas a la integración.
-Sin ellas todo funciona igual: el asistente prueba códigos por tipo de equipo. Fuentes y método: [marcas.md](marcas.md).
+El chip conoce 660 códigos de equipos, pero no de qué marca son, y las listas públicas que los relacionan prohíben copiarlas. Todo funciona sin ellas: se prueban códigos por tipo de equipo. [Por qué, y cómo armar tu lista](docs/brands.es.md).
 
 ## Documentos
 
@@ -134,16 +126,19 @@ Sin ellas todo funciona igual: el asistente prueba códigos por tipo de equipo. 
 |---|---|
 | [chip-uei.md](chip-uei.md) | órdenes, respuestas y formato de captura del chip. Sirve más allá del Gear4 |
 | [protocolo.md](protocolo.md) | el Gear4: Bluetooth, iAP1 de Apple y sus propios comandos |
+| [aparatos-parecidos.md](aparatos-parecidos.md) | qué aparatos pueden llevar el mismo chip y cómo reconocerlo sin riesgo |
 | [impl/contrato-mqtt.md](impl/contrato-mqtt.md) | qué debe cumplir un puente para funcionar con la tarjeta |
 | [preguntas-abiertas.md](preguntas-abiertas.md) | lo que todavía no sabemos |
 | [exploracion/](exploracion/README.md) | el cliente de Linux, herramientas de estudio y [lo que no funcionó](exploracion/lo-que-no-funciono.md) |
 
 ## Quién lo hace
 
-**Techthropic** es un canal documental sobre cómo la tecnología transforma la cultura, el poder y la vida diaria, y sobre qué pasa cuando las máquinas que compramos dejan de obedecernos. Revivir un
-aparato que su fabricante abandonó es esa misma historia en pequeño. Si te sirvió, pasa por el canal:
+El control seguía funcionando. Lo que desapareció fue la app.
 
-**[YouTube](https://www.youtube.com/@Techthropic)** · [Instagram](https://www.instagram.com/techthropic) · [TikTok](https://www.tiktok.com/@techthropic) · [X](https://x.com/techthropic)
+¿Quién decide cuándo deja de servir algo que ya pagaste? De eso trata **Techthropic**, un canal documental sobre la tecnología y el poder que hay detrás. Los primeros documentales están en camino:
+**[suscríbete en YouTube para ver el primero](https://www.youtube.com/@Techthropic)**.
+
+También en [Instagram](https://www.instagram.com/techthropic) · [TikTok](https://www.tiktok.com/@techthropic) · [X](https://x.com/techthropic)
 
 ## Licencia y créditos
 
