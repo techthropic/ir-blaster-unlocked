@@ -1,0 +1,8 @@
+build/
+sdkconfig
+sdkconfig.old
+prueba/repetir
+prueba/fallas
+prueba/contrato
+red.env
+red-sin-broker.env

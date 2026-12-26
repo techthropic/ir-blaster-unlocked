@@ -1,0 +1,14 @@
+build/
+sdkconfig
+sdkconfig.old
+.env
+red*.env
+__pycache__/
+*.pyc
+# De otros, o con datos de tu aparato
+terceros/
+apk/
+firmware/
+decompilado/
+capturas/
+marcas.tsv
