@@ -27,7 +27,7 @@ Unblocking or pairing Bluetooth changes the person's computer: ask first.
 
 ## Another device with a UEI chip
 
-Read [aparatos-parecidos.md](aparatos-parecidos.md) and [chip-uei.md](chip-uei.md). Start with order `0B` (version), which only reads. Keep `impl/esp32/main/uei.c` free of transport code, implement
+Read [similar-devices.md](similar-devices.md) and [uei-ir-chip.md](uei-ir-chip.md). Start with order `0B` (version), which only reads. Keep `impl/esp32/main/uei.c` free of transport code, implement
 [impl/contrato-mqtt.md](impl/contrato-mqtt.md), and announce in `capacidades` only what was tested. Whatever the outcome, and whether or not the device is
 listed, offer to help the person write a *device report* issue: each one that works joins the table. They submit it, not you.
 

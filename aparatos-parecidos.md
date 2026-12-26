@@ -1,5 +1,7 @@
 # Si no tienes un Gear4, pero sí algo parecido
 
+Español · **[English](similar-devices.md)**
+
 Quedan pocos Gear4. Lo que sirve a más gente es lo de adentro: **un chip infrarrojo de Universal Electronics (UEI) que se maneja por puerto serie**. Esta guía dice qué
 aparatos hablan algo parecido, cómo reconocerlos y qué parte de este trabajo se puede aprovechar.
 

@@ -1,5 +1,7 @@
 # Chip infrarrojo de UEI (Universal Electronics) — protocolo serie
 
+Español · **[English](uei-ir-chip.md)**
+
 El chip IR del Gear4 UnityRemote habla el protocolo «QuickSet» de UEI. Escrito aparte porque sirve para otros aparatos con chips de la misma casa.
 Verificado el 2026-12-25 en un PG467 (hardware 1.3.1), a través de su Bluetooth: el UART no se ha tocado directamente.
 

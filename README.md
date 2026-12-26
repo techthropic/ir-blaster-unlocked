@@ -50,7 +50,7 @@ The televisions that obeyed were two Samsung sets; other brands' codes are liste
 ### Tried it on another device? Tell us
 
 **Listed or not, if it worked, [report it](https://github.com/techthropic/ir-blaster-unlocked/issues/new?template=device-report.md)** and we will add it to the table: that is how the count of resurrected devices grows. If it failed, that helps too: it
-saves someone else the attempt. [aparatos-parecidos.md](aparatos-parecidos.md) explains how to recognize the chip safely and where each row comes from.
+saves someone else the attempt. [similar-devices.md](similar-devices.md) explains how to recognize the chip safely and where each row comes from.
 
 ## What it does
 
@@ -130,11 +130,12 @@ Without them everything still works: the wizard tries codes by device type. Sour
 
 ## Documents
 
-They are in Spanish; the byte tables read the same in any language, and translations are welcome.
+The first two are in English and Spanish. The rest are in Spanish; the byte tables read the same in any language, and translations are welcome.
 
 | | |
 |---|---|
-| [chip-uei.md](chip-uei.md) | the chip's orders, replies and capture format. Useful beyond the Gear4 |
+| [uei-ir-chip.md](uei-ir-chip.md) | **in English**: the chip's orders, replies and capture format. Useful beyond the Gear4 |
+| [similar-devices.md](similar-devices.md) | **in English**: which devices may carry the same chip, and how to recognize it safely |
 | [protocolo.md](protocolo.md) | the Gear4: Bluetooth, Apple's iAP1 and its own commands |
 | [impl/contrato-mqtt.md](impl/contrato-mqtt.md) | what a bridge must do to work with the card |
 | [preguntas-abiertas.md](preguntas-abiertas.md) | what we do not know yet |
