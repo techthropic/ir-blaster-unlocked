@@ -5,9 +5,16 @@ permissions:
 jobs:
   firmware:
     runs-on: ubuntu-latest
-    container: espressif/idf:v5.5.6
     steps:
       - uses: actions/checkout@v7
+      # The full ESP-IDF image fills the runner's disk, so only the ESP32 tools are installed
+      - name: Free disk space
+        run: sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc && df -h /
+      - name: ESP-IDF for ESP32
+        run: |
+          echo "IDF_PATH=$HOME/esp-idf" >> "$GITHUB_ENV"
+          git clone -q --depth 1 -b v5.5.6 --recurse-submodules --shallow-submodules https://github.com/espressif/esp-idf "$HOME/esp-idf"
+          "$HOME/esp-idf/install.sh" esp32
       - name: Host tests
         run: bash impl/esp32/prueba/correr.sh
       - name: Firmware

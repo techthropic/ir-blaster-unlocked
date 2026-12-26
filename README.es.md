@@ -13,6 +13,14 @@ aparato queda de adorno aunque el chip esté perfecto. Este proyecto documenta c
 >
 > Se entienden por el [contrato MQTT 2](impl/contrato-mqtt.md). El puente 0.1 funciona con la integración 0.1. ¿Usas un asistente de IA? Dale [AGENTS.md](AGENTS.md).
 
+## ¿Es lo que buscas?
+
+- Tienes un **Gear4 UnityRemote** (también escrito *Gear4 Unity Remote* o *Gear 4 Unity Remote*, modelo PG467), el control remoto universal Bluetooth de 2010 para iPhone, iPod touch y iPad, y **su app ya no está disponible**. Con esto vuelve a funcionar sin la app y sin un iPhone.
+- Tienes un celular, una tableta o un control con emisor infrarrojo de **Universal Electronics (UEI)**, o que usa su programa **QuickSet**, y quieres saber cómo se maneja el chip.
+- Quieres **aprender y emitir códigos infrarrojos por MQTT** o desde Home Assistant con ese aparato.
+
+No tiene relación con *Unity Remote*, la app del motor de videojuegos Unity.
+
 **Dos formas de usarlo:**
 
 | | Con un ESP32 | Desde un PC con Linux |

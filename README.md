@@ -13,6 +13,14 @@ becomes a paperweight, even though the chip is fine. This project documents how 
 >
 > They speak [MQTT contract 2](impl/contrato-mqtt.md). Bridge 0.1 works with integration 0.1. Using an AI assistant? Point it at [AGENTS.md](AGENTS.md).
 
+## Is this what you are looking for?
+
+- You have a **Gear4 UnityRemote** (also written *Gear4 Unity Remote* or *Gear 4 Unity Remote*, model PG467), the 2010 Bluetooth universal remote for iPhone, iPod touch and iPad, and **its app is no longer available**. This makes it work again without the app and without an iPhone.
+- You have a phone, tablet or remote with an infrared blaster by **Universal Electronics (UEI)**, or one that uses its **QuickSet** software, and want to know how the chip is driven.
+- You want to **learn and send infrared codes over MQTT** or from Home Assistant with that hardware.
+
+It is not related to *Unity Remote*, the app of the Unity game engine.
+
 **Two ways to use it:**
 
 | | With an ESP32 | From a Linux PC |
