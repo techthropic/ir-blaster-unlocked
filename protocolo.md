@@ -1,5 +1,7 @@
 # Gear4 UnityRemote — protocolo
 
+Español · **[English](gear4-bluetooth-protocol.md)**
+
 **Fuente que manda:** el dispositivo en vivo y luego el código. Contrastado contra el dispositivo el 2026-12-25.
 
 Cómo se obtuvo: SDP y saludo iAP en vivo desde Linux (`exploracion/iap_saludo.py`). La app no se consiguió: los comandos salen del firmware y los del chip IR, de una app de su fabricante.

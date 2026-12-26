@@ -15,7 +15,7 @@ devices speak something similar, how to recognize them and which part of this wo
 | MQTT contract | `impl/contrato-mqtt.md`, and [the simulator](https://github.com/techthropic/ir-blaster-unlocked-homeassistant/tree/main/simulador) to try it without hardware | yes |
 | Chip orders | [uei-ir-chip.md](uei-ir-chip.md) | yes, if the chip is from the same family; the header and the length may change |
 | Codes per brand and key names | `marcas.md`, `teclas.tsv`, and `marcas.tsv`, which you build yourself | the numbers are UEI's and repeat across its products; what each chip carries does not |
-| Bluetooth and Apple iAP | `protocolo.md` | only on the Gear4, or as an example for another iPhone accessory of that time |
+| Bluetooth and Apple iAP | [gear4-bluetooth-protocol.md](gear4-bluetooth-protocol.md) | only on the Gear4, or as an example for another iPhone accessory of that time |
 
 ## The Android app that taught us the chip's language
 

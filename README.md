@@ -130,13 +130,13 @@ Without them everything still works: the wizard tries codes by device type. Sour
 
 ## Documents
 
-The first two are in English and Spanish. The rest are in Spanish; the byte tables read the same in any language, and translations are welcome.
+The first three are in English and Spanish. The rest are in Spanish; the byte tables read the same in any language, and translations are welcome.
 
 | | |
 |---|---|
 | [uei-ir-chip.md](uei-ir-chip.md) | **in English**: the chip's orders, replies and capture format. Useful beyond the Gear4 |
 | [similar-devices.md](similar-devices.md) | **in English**: which devices may carry the same chip, and how to recognize it safely |
-| [protocolo.md](protocolo.md) | the Gear4: Bluetooth, Apple's iAP1 and its own commands |
+| [gear4-bluetooth-protocol.md](gear4-bluetooth-protocol.md) | **in English**: the Gear4's Bluetooth link, Apple's iAP1 and its own commands |
 | [impl/contrato-mqtt.md](impl/contrato-mqtt.md) | what a bridge must do to work with the card |
 | [preguntas-abiertas.md](preguntas-abiertas.md) | what we do not know yet |
 | [exploracion/](exploracion/README.md) | the Linux client, research tools and [what did not work](exploracion/lo-que-no-funciono.md) |
